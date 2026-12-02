@@ -1,6 +1,6 @@
 {
   "hub_url": "https://www.seattle.gov/parks/pools",
-  "scraped_at": "2026-12-01T03:14:55+00:00",
+  "scraped_at": "2026-12-02T11:21:22+00:00",
   "schedule_year": 2026,
   "pools": [
     {
@@ -137,10 +137,7 @@
       "holiday_note": null,
       "holiday_list": [],
       "holiday_schedule": null,
-      "closure": {
-        "heading": "Queen Anne Pool will remain closed until fall 2027 due to a significant underground leak requiring major repair.",
-        "note": "A permanent fix will be completed as part of the Citywide Pool Renovation Project (future updates and timeline on this project will be shared on this website and in our Queen Anne Pool newsletter)."
-      }
+      "closure": null
     },
     {
       "slug": "rainier-beach-pool",
