@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
-  "condition": "Light Rain",
-  "icon": "rain",
-  "high_f": 47,
-  "low_f": 43,
+  "date": "2026-12-04",
+  "condition": "Cloudy",
+  "icon": "cloudy",
+  "high_f": 48,
+  "low_f": 42,
   "hourly": [
     {
       "hour": 0,
@@ -23,7 +23,7 @@
     },
     {
       "hour": 4,
-      "temp_f": 44
+      "temp_f": 42
     },
     {
       "hour": 5,
@@ -31,7 +31,7 @@
     },
     {
       "hour": 6,
-      "temp_f": 44
+      "temp_f": 43
     },
     {
       "hour": 7,
@@ -55,19 +55,19 @@
     },
     {
       "hour": 12,
-      "temp_f": 46
+      "temp_f": 47
     },
     {
       "hour": 13,
-      "temp_f": 46
+      "temp_f": 48
     },
     {
       "hour": 14,
-      "temp_f": 47
+      "temp_f": 48
     },
     {
       "hour": 15,
-      "temp_f": 47
+      "temp_f": 48
     },
     {
       "hour": 16,
@@ -79,11 +79,11 @@
     },
     {
       "hour": 18,
-      "temp_f": 44
+      "temp_f": 43
     },
     {
       "hour": 19,
-      "temp_f": 43
+      "temp_f": 42
     },
     {
       "hour": 20,
@@ -91,7 +91,7 @@
     },
     {
       "hour": 21,
-      "temp_f": 44
+      "temp_f": 43
     },
     {
       "hour": 22,
@@ -99,7 +99,7 @@
     },
     {
       "hour": 23,
-      "temp_f": 43
+      "temp_f": 42
     }
   ],
   "checkpoints": [
@@ -108,28 +108,28 @@
       "label": "8 AM",
       "temp_f": 44,
       "uv_index": 0,
-      "rain_chance": 86
+      "rain_chance": 2
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "temp_f": 46,
-      "uv_index": 0,
-      "rain_chance": 77
+      "temp_f": 47,
+      "uv_index": 1,
+      "rain_chance": 0
     },
     {
       "hour": 16,
       "label": "4 PM",
       "temp_f": 46,
       "uv_index": 0,
-      "rain_chance": 19
+      "rain_chance": 2
     },
     {
       "hour": 20,
       "label": "8 PM",
       "temp_f": 43,
       "uv_index": 0,
-      "rain_chance": 26
+      "rain_chance": 5
     }
   ]
 }
