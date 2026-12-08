@@ -1,7 +1,7 @@
 {
   "source_url": "https://www.trumba.com/calendars/kalendaro.json?filterview=SeriesStoryTime",
   "calendar_page_url": "https://www.spl.org/programs-and-services/fun-and-games/story-time/story-time-calendar",
-  "scraped_at": "2026-12-06T21:28:12+00:00",
+  "scraped_at": "2026-12-08T03:09:16+00:00",
   "date_range": {
     "start": "2026-12-07",
     "end": "2027-01-26"
@@ -188,20 +188,6 @@
       "end_min": 660,
       "location_note": "Meeting Room / Sala de reuniones",
       "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D211897284"
-    },
-    {
-      "branch": "Douglass-Truth Branch",
-      "neighborhood_bucket": "capitol-hill-central-district",
-      "neighborhood_label": "Capitol Hill / Central District",
-      "age_group": "family",
-      "title": "Family Story Time",
-      "date": "2026-12-09",
-      "start_time": "10:30 AM",
-      "end_time": "11:00 AM",
-      "start_min": 630,
-      "end_min": 660,
-      "location_note": "Meeting Room",
-      "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D212186968"
     },
     {
       "branch": "Greenwood Branch",
@@ -1639,9 +1625,9 @@
       "title": "Musical Story Time",
       "date": "2027-01-09",
       "start_time": "10:30 AM",
-      "end_time": "12:30 PM",
+      "end_time": "11:30 AM",
       "start_min": 630,
-      "end_min": 750,
+      "end_min": 690,
       "location_note": "",
       "url": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214116116"
     },
