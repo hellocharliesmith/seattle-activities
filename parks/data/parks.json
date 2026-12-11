@@ -1,7 +1,10 @@
 {
   "source": "Seattle GeoData (data-seattlecitygis.opendata.arcgis.com), Seattle Parks & Recreation layers",
-  "scraped_at": "2026-12-10T04:03:48+00:00",
-  "amenity_layer_errors": [],
+  "scraped_at": "2026-12-11T06:32:32+00:00",
+  "amenity_layer_errors": [
+    "https://www.seattle.gov/parks/parks/parks-e-h: HTTP Error 504: Gateway Time-out",
+    "https://www.seattle.gov/parks/parks/parks-u-z: HTTP Error 502: Bad Gateway"
+  ],
   "parks": [
     {
       "slug": "1125-harvard-ave-e",
