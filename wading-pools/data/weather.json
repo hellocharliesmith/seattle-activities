@@ -1,135 +1,135 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "condition": "Cloudy",
   "icon": "cloudy",
-  "high_f": 45,
-  "low_f": 37,
+  "high_f": 43,
+  "low_f": 34,
   "hourly": [
     {
       "hour": 0,
-      "temp_f": 41
+      "temp_f": 37
     },
     {
       "hour": 1,
-      "temp_f": 42
-    },
-    {
-      "hour": 2,
-      "temp_f": 42
-    },
-    {
-      "hour": 3,
-      "temp_f": 41
-    },
-    {
-      "hour": 4,
-      "temp_f": 41
-    },
-    {
-      "hour": 5,
-      "temp_f": 40
-    },
-    {
-      "hour": 6,
-      "temp_f": 40
-    },
-    {
-      "hour": 7,
-      "temp_f": 40
-    },
-    {
-      "hour": 8,
-      "temp_f": 41
-    },
-    {
-      "hour": 9,
-      "temp_f": 40
-    },
-    {
-      "hour": 10,
-      "temp_f": 42
-    },
-    {
-      "hour": 11,
-      "temp_f": 42
-    },
-    {
-      "hour": 12,
-      "temp_f": 44
-    },
-    {
-      "hour": 13,
-      "temp_f": 44
-    },
-    {
-      "hour": 14,
-      "temp_f": 45
-    },
-    {
-      "hour": 15,
-      "temp_f": 44
-    },
-    {
-      "hour": 16,
-      "temp_f": 43
-    },
-    {
-      "hour": 17,
-      "temp_f": 43
-    },
-    {
-      "hour": 18,
-      "temp_f": 42
-    },
-    {
-      "hour": 19,
-      "temp_f": 40
-    },
-    {
-      "hour": 20,
       "temp_f": 39
     },
     {
+      "hour": 2,
+      "temp_f": 39
+    },
+    {
+      "hour": 3,
+      "temp_f": 37
+    },
+    {
+      "hour": 4,
+      "temp_f": 36
+    },
+    {
+      "hour": 5,
+      "temp_f": 36
+    },
+    {
+      "hour": 6,
+      "temp_f": 37
+    },
+    {
+      "hour": 7,
+      "temp_f": 35
+    },
+    {
+      "hour": 8,
+      "temp_f": 34
+    },
+    {
+      "hour": 9,
+      "temp_f": 36
+    },
+    {
+      "hour": 10,
+      "temp_f": 39
+    },
+    {
+      "hour": 11,
+      "temp_f": 41
+    },
+    {
+      "hour": 12,
+      "temp_f": 42
+    },
+    {
+      "hour": 13,
+      "temp_f": 43
+    },
+    {
+      "hour": 14,
+      "temp_f": 43
+    },
+    {
+      "hour": 15,
+      "temp_f": 42
+    },
+    {
+      "hour": 16,
+      "temp_f": 42
+    },
+    {
+      "hour": 17,
+      "temp_f": 42
+    },
+    {
+      "hour": 18,
+      "temp_f": 41
+    },
+    {
+      "hour": 19,
+      "temp_f": 41
+    },
+    {
+      "hour": 20,
+      "temp_f": 41
+    },
+    {
       "hour": 21,
-      "temp_f": 38
+      "temp_f": 41
     },
     {
       "hour": 22,
-      "temp_f": 38
+      "temp_f": 41
     },
     {
       "hour": 23,
-      "temp_f": 37
+      "temp_f": 41
     }
   ],
   "checkpoints": [
     {
       "hour": 8,
       "label": "8 AM",
-      "temp_f": 41,
+      "temp_f": 34,
       "uv_index": 0,
-      "rain_chance": 21
+      "rain_chance": 1
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "temp_f": 44,
+      "temp_f": 42,
       "uv_index": 1,
-      "rain_chance": 10
+      "rain_chance": 1
     },
     {
       "hour": 16,
       "label": "4 PM",
-      "temp_f": 43,
+      "temp_f": 42,
       "uv_index": 0,
-      "rain_chance": 6
+      "rain_chance": 1
     },
     {
       "hour": 20,
       "label": "8 PM",
-      "temp_f": 39,
+      "temp_f": 41,
       "uv_index": 0,
-      "rain_chance": 6
+      "rain_chance": 13
     }
   ]
 }
