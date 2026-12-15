@@ -1,6 +1,6 @@
 {
   "source": "Seattle GeoData (data-seattlecitygis.opendata.arcgis.com), Seattle Parks & Recreation layers",
-  "scraped_at": "2026-12-14T04:20:41+00:00",
+  "scraped_at": "2026-12-15T10:45:41+00:00",
   "amenity_layer_errors": [],
   "parks": [
     {
@@ -167,7 +167,7 @@
       "neighborhood_bucket": "north-seattle",
       "neighborhood_label": "North Seattle",
       "has_playground": true,
-      "has_picnic": false,
+      "has_picnic": true,
       "has_restroom": false,
       "has_sport_court": false,
       "has_splashpad": false,
