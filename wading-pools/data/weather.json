@@ -1,135 +1,135 @@
 {
-  "date": "2026-12-19",
-  "condition": "Light Snow",
+  "date": "2026-12-20",
+  "condition": "Heavy Snow",
   "icon": "snow",
-  "high_f": 44,
-  "low_f": 38,
+  "high_f": 39,
+  "low_f": 33,
   "hourly": [
     {
       "hour": 0,
-      "temp_f": 44
+      "temp_f": 38
     },
     {
       "hour": 1,
-      "temp_f": 44
+      "temp_f": 38
     },
     {
       "hour": 2,
-      "temp_f": 44
+      "temp_f": 38
     },
     {
       "hour": 3,
-      "temp_f": 43
+      "temp_f": 37
     },
     {
       "hour": 4,
-      "temp_f": 42
+      "temp_f": 38
     },
     {
       "hour": 5,
-      "temp_f": 41
+      "temp_f": 37
     },
     {
       "hour": 6,
-      "temp_f": 40
+      "temp_f": 37
     },
     {
       "hour": 7,
-      "temp_f": 40
+      "temp_f": 37
     },
     {
       "hour": 8,
-      "temp_f": 39
+      "temp_f": 37
     },
     {
       "hour": 9,
-      "temp_f": 39
+      "temp_f": 38
     },
     {
       "hour": 10,
-      "temp_f": 40
+      "temp_f": 39
     },
     {
       "hour": 11,
-      "temp_f": 41
+      "temp_f": 38
     },
     {
       "hour": 12,
-      "temp_f": 41
+      "temp_f": 37
     },
     {
       "hour": 13,
-      "temp_f": 40
+      "temp_f": 36
     },
     {
       "hour": 14,
-      "temp_f": 40
+      "temp_f": 35
     },
     {
       "hour": 15,
-      "temp_f": 40
+      "temp_f": 34
     },
     {
       "hour": 16,
-      "temp_f": 41
+      "temp_f": 33
     },
     {
       "hour": 17,
-      "temp_f": 41
+      "temp_f": 33
     },
     {
       "hour": 18,
-      "temp_f": 40
+      "temp_f": 33
     },
     {
       "hour": 19,
-      "temp_f": 40
+      "temp_f": 33
     },
     {
       "hour": 20,
-      "temp_f": 40
+      "temp_f": 34
     },
     {
       "hour": 21,
-      "temp_f": 40
+      "temp_f": 34
     },
     {
       "hour": 22,
-      "temp_f": 40
+      "temp_f": 34
     },
     {
       "hour": 23,
-      "temp_f": 39
+      "temp_f": 36
     }
   ],
   "checkpoints": [
     {
       "hour": 8,
       "label": "8 AM",
-      "temp_f": 39,
+      "temp_f": 37,
       "uv_index": 0,
-      "rain_chance": 83
+      "rain_chance": 19
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "temp_f": 41,
+      "temp_f": 37,
       "uv_index": 0,
-      "rain_chance": 40
+      "rain_chance": 100
     },
     {
       "hour": 16,
       "label": "4 PM",
-      "temp_f": 41,
+      "temp_f": 33,
       "uv_index": 0,
-      "rain_chance": 10
+      "rain_chance": 100
     },
     {
       "hour": 20,
       "label": "8 PM",
-      "temp_f": 40,
+      "temp_f": 34,
       "uv_index": 0,
-      "rain_chance": 7
+      "rain_chance": 98
     }
   ]
 }
