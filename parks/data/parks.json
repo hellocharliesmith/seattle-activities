@@ -1,6 +1,6 @@
 {
   "source": "Seattle GeoData (data-seattlecitygis.opendata.arcgis.com), Seattle Parks & Recreation layers",
-  "scraped_at": "2026-12-20T17:41:47+00:00",
+  "scraped_at": "2026-12-21T21:38:39+00:00",
   "amenity_layer_errors": [],
   "parks": [
     {
@@ -1187,7 +1187,7 @@
       "neighborhood_bucket": "other",
       "neighborhood_label": "Other Seattle",
       "has_playground": false,
-      "has_picnic": false,
+      "has_picnic": true,
       "has_restroom": false,
       "has_sport_court": false,
       "has_splashpad": false,
@@ -4009,7 +4009,7 @@
       "neighborhood_bucket": "southeast-seattle",
       "neighborhood_label": "Southeast Seattle",
       "has_playground": true,
-      "has_picnic": false,
+      "has_picnic": true,
       "has_restroom": true,
       "has_sport_court": true,
       "has_splashpad": false,
@@ -6151,7 +6151,7 @@
       "neighborhood_bucket": "southeast-seattle",
       "neighborhood_label": "Southeast Seattle",
       "has_playground": false,
-      "has_picnic": false,
+      "has_picnic": true,
       "has_restroom": false,
       "has_sport_court": false,
       "has_splashpad": false,
