@@ -1,6 +1,6 @@
 {
   "source": "Seattle GeoData (data-seattlecitygis.opendata.arcgis.com), Seattle Parks & Recreation layers",
-  "scraped_at": "2026-12-27T18:26:36+00:00",
+  "scraped_at": "2026-12-28T23:18:59+00:00",
   "amenity_layer_errors": [],
   "parks": [
     {
@@ -254,7 +254,7 @@
       "has_playground": false,
       "has_picnic": false,
       "has_restroom": false,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -1733,7 +1733,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -2651,7 +2651,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": false,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -2668,7 +2668,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -3093,7 +3093,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": true,
       "has_offleash": false
     },
@@ -4249,7 +4249,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -4555,7 +4555,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -4657,7 +4657,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -5031,7 +5031,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -6357,7 +6357,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -6493,7 +6493,7 @@
       "has_playground": false,
       "has_picnic": true,
       "has_restroom": false,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -6629,7 +6629,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -6680,7 +6680,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": false,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -7513,7 +7513,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": false
     },
@@ -7700,7 +7700,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": true,
       "has_offleash": false
     },
@@ -7734,7 +7734,7 @@
       "has_playground": true,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": true,
       "has_offleash": false
     },
@@ -8295,7 +8295,7 @@
       "has_playground": false,
       "has_picnic": true,
       "has_restroom": true,
-      "has_sport_court": true,
+      "has_sport_court": false,
       "has_splashpad": false,
       "has_offleash": true
     },
