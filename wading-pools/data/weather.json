@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-28",
-  "condition": "Drizzle",
+  "date": "2026-12-29",
+  "condition": "Heavy Drizzle",
   "icon": "rain",
-  "high_f": 49,
-  "low_f": 42,
+  "high_f": 50,
+  "low_f": 43,
   "hourly": [
     {
       "hour": 0,
-      "temp_f": 42
+      "temp_f": 44
     },
     {
       "hour": 1,
-      "temp_f": 42
+      "temp_f": 44
     },
     {
       "hour": 2,
@@ -27,15 +27,15 @@
     },
     {
       "hour": 5,
-      "temp_f": 42
+      "temp_f": 43
     },
     {
       "hour": 6,
-      "temp_f": 42
+      "temp_f": 43
     },
     {
       "hour": 7,
-      "temp_f": 45
+      "temp_f": 43
     },
     {
       "hour": 8,
@@ -43,43 +43,43 @@
     },
     {
       "hour": 9,
-      "temp_f": 45
+      "temp_f": 43
     },
     {
       "hour": 10,
-      "temp_f": 47
+      "temp_f": 45
     },
     {
       "hour": 11,
-      "temp_f": 48
+      "temp_f": 47
     },
     {
       "hour": 12,
-      "temp_f": 48
+      "temp_f": 50
     },
     {
       "hour": 13,
-      "temp_f": 48
+      "temp_f": 50
     },
     {
       "hour": 14,
-      "temp_f": 48
+      "temp_f": 50
     },
     {
       "hour": 15,
-      "temp_f": 49
-    },
-    {
-      "hour": 16,
       "temp_f": 48
     },
     {
-      "hour": 17,
+      "hour": 16,
       "temp_f": 47
     },
     {
+      "hour": 17,
+      "temp_f": 46
+    },
+    {
       "hour": 18,
-      "temp_f": 47
+      "temp_f": 46
     },
     {
       "hour": 19,
@@ -91,7 +91,7 @@
     },
     {
       "hour": 21,
-      "temp_f": 45
+      "temp_f": 46
     },
     {
       "hour": 22,
@@ -99,7 +99,7 @@
     },
     {
       "hour": 23,
-      "temp_f": 45
+      "temp_f": 44
     }
   ],
   "checkpoints": [
@@ -108,28 +108,28 @@
       "label": "8 AM",
       "temp_f": 43,
       "uv_index": 0,
-      "rain_chance": 1
+      "rain_chance": 3
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "temp_f": 48,
+      "temp_f": 50,
       "uv_index": 1,
-      "rain_chance": 12
+      "rain_chance": 10
     },
     {
       "hour": 16,
       "label": "4 PM",
-      "temp_f": 48,
+      "temp_f": 47,
       "uv_index": 0,
-      "rain_chance": 26
+      "rain_chance": 84
     },
     {
       "hour": 20,
       "label": "8 PM",
       "temp_f": 46,
       "uv_index": 0,
-      "rain_chance": 55
+      "rain_chance": 61
     }
   ]
 }
