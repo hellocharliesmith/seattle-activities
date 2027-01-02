@@ -1,97 +1,97 @@
 {
-  "date": "2027-01-01",
-  "condition": "Cloudy",
-  "icon": "cloudy",
-  "high_f": 47,
-  "low_f": 36,
+  "date": "2027-01-02",
+  "condition": "Foggy",
+  "icon": "fog",
+  "high_f": 42,
+  "low_f": 33,
   "hourly": [
     {
       "hour": 0,
-      "temp_f": 38
-    },
-    {
-      "hour": 1,
-      "temp_f": 37
-    },
-    {
-      "hour": 2,
       "temp_f": 36
     },
     {
+      "hour": 1,
+      "temp_f": 35
+    },
+    {
+      "hour": 2,
+      "temp_f": 34
+    },
+    {
       "hour": 3,
-      "temp_f": 38
+      "temp_f": 33
     },
     {
       "hour": 4,
-      "temp_f": 38
+      "temp_f": 33
     },
     {
       "hour": 5,
-      "temp_f": 38
+      "temp_f": 35
     },
     {
       "hour": 6,
-      "temp_f": 37
+      "temp_f": 35
     },
     {
       "hour": 7,
-      "temp_f": 38
+      "temp_f": 35
     },
     {
       "hour": 8,
-      "temp_f": 38
+      "temp_f": 36
     },
     {
       "hour": 9,
-      "temp_f": 38
+      "temp_f": 37
     },
     {
       "hour": 10,
-      "temp_f": 42
+      "temp_f": 39
     },
     {
       "hour": 11,
-      "temp_f": 45
-    },
-    {
-      "hour": 12,
-      "temp_f": 47
-    },
-    {
-      "hour": 13,
-      "temp_f": 47
-    },
-    {
-      "hour": 14,
-      "temp_f": 47
-    },
-    {
-      "hour": 15,
-      "temp_f": 46
-    },
-    {
-      "hour": 16,
-      "temp_f": 44
-    },
-    {
-      "hour": 17,
-      "temp_f": 42
-    },
-    {
-      "hour": 18,
       "temp_f": 40
     },
     {
-      "hour": 19,
+      "hour": 12,
+      "temp_f": 41
+    },
+    {
+      "hour": 13,
+      "temp_f": 41
+    },
+    {
+      "hour": 14,
+      "temp_f": 42
+    },
+    {
+      "hour": 15,
+      "temp_f": 42
+    },
+    {
+      "hour": 16,
+      "temp_f": 40
+    },
+    {
+      "hour": 17,
       "temp_f": 39
+    },
+    {
+      "hour": 18,
+      "temp_f": 37
+    },
+    {
+      "hour": 19,
+      "temp_f": 37
     },
     {
       "hour": 20,
-      "temp_f": 39
+      "temp_f": 38
     },
     {
       "hour": 21,
-      "temp_f": 39
+      "temp_f": 37
     },
     {
       "hour": 22,
@@ -106,28 +106,28 @@
     {
       "hour": 8,
       "label": "8 AM",
-      "temp_f": 38,
+      "temp_f": 36,
       "uv_index": 0,
-      "rain_chance": 6
+      "rain_chance": 2
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "temp_f": 47,
+      "temp_f": 41,
       "uv_index": 1,
-      "rain_chance": 1
+      "rain_chance": 0
     },
     {
       "hour": 16,
       "label": "4 PM",
-      "temp_f": 44,
+      "temp_f": 40,
       "uv_index": 0,
-      "rain_chance": 3
+      "rain_chance": 1
     },
     {
       "hour": 20,
       "label": "8 PM",
-      "temp_f": 39,
+      "temp_f": 38,
       "uv_index": 0,
       "rain_chance": 3
     }
